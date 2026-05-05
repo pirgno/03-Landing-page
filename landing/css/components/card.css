@@ -1,0 +1,23 @@
+.card{
+border: 1px solid, grey;
+border-radius: 2px;
+box-shadow: 3px 4px 4pc rgba(0, 0, 0, 0.2);
+width: 200px;
+text-align: center;
+
+
+
+
+
+}
+.cards{
+display: flex;
+justify-content: space-evenly;
+
+}
+
+.card img{
+  width: 150px;
+
+
+}

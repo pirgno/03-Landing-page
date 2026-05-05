@@ -1,0 +1,15 @@
+.banner{
+  /* margin: 0 auto; */
+  background-image: url("../../images/background.png");
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.banner p{
+  color: grey
+}
